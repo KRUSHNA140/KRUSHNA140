@@ -1,0 +1,5 @@
+{
+  "name": "CuraFind",
+  "description": "A premium healthcare platform for doctors and patients with secure OTP-based access and profile management.",
+  "requestFramePermissions": ["geolocation"]
+}
